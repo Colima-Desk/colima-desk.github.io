@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colima Desk: Colima, with a window (a free Mac app)</title>
+  <meta name="description" content="Free, open source Mac app for Colima: your Docker machines, containers, images and logs in one window. No account. Early release, coming soon.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://colima-desk.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colima Desk">
+  <meta property="og:title" content="Colima Desk: Colima, with a window">
+  <meta property="og:description" content="A free, open source Mac app for Colima. See your Docker machines, start and stop them, and look inside your containers. No account.">
+  <meta property="og:url" content="https://colima-desk.github.io/">
+  <meta property="og:image" content="https://colima-desk.github.io/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colima Desk window with containers grouped by compose project">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@manlybeachlabs">
+  <meta name="twitter:title" content="Colima Desk: Colima, with a window">
+  <meta name="twitter:description" content="A free, open source Mac app for Colima. See your Docker machines, start and stop them, and look inside your containers. No account.">
+  <meta name="twitter:image" content="https://colima-desk.github.io/images/og.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Colima Desk, home">
+      <img src="logo.svg" alt="" width="24" height="24">
+      <span>Colima Desk</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a href="https://github.com/manlybeachlabs/colima-desk?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=github" aria-label="Colima Desk on GitHub" title="GitHub">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <div class="wrap hero">
+    <img class="logo rise" src="logo.svg" alt="Colima Desk" width="128" height="128">
+    <h1 class="rise rise-2">Colima, with a window.</h1>
+    <p class="sub rise rise-2">A free Mac app for Colima. Your Docker machines, their containers and logs, in one window.</p>
+    <div class="buttons rise rise-3">
+      <span class="btn btn-primary" role="link" aria-disabled="true" title="The first public release is on its way">Download <small>coming soon</small></span>
+      <a class="btn btn-soft" href="#how">How it works</a>
+    </div>
+    <p class="note rise rise-3">Free and open source (MIT). macOS 26 or later. The first public release is on its way.</p>
+
+    <div class="frame rise rise-3">
+      <picture>
+        <source srcset="images/hero-dark.webp" media="(prefers-color-scheme: dark)">
+        <img src="images/hero-light.webp" width="1280" height="800" fetchpriority="high"
+             alt="The Colima Desk window: containers grouped by compose project (blog, metrics, shop) on the left, the files inside the selected container on the right.">
+      </picture>
+    </div>
+  </div>
+
+  <!-- How it's different -->
+  <section id="how" class="wrap">
+    <h2>How it’s different</h2>
+    <p class="intro">Some Docker apps run one engine that is always on. Colima gives each small machine its own Docker, and Colima Desk is a window on those machines.</p>
+
+    <div class="diagram" aria-label="One engine compared with Colima machines">
+      <div class="side">
+        <h3>One always-on engine</h3>
+        <p class="who">The way Docker Desktop and OrbStack work</p>
+        <div class="engine-big"><span class="dot"></span>one engine · every project</div>
+        <p class="foot">Everything shares one Docker. Simple, and it is always there.</p>
+      </div>
+      <div class="side">
+        <h3>Colima machines</h3>
+        <p class="who">What Colima Desk shows you</p>
+        <div class="lane"><span class="pill on"><span class="dot"></span>default</span><span class="arrow">→</span><span>its own Docker</span></div>
+        <div class="lane"><span class="pill"><span class="dot off"></span>work</span><span class="arrow">→</span><span>its own Docker</span></div>
+        <div class="lane"><span class="pill"><span class="dot off"></span>k8s</span><span class="arrow">→</span><span>Docker + Kubernetes</span></div>
+        <p class="foot">A <code>default</code> machine for everyday work, a <code>work</code> one for the big project. Start and stop them separately.</p>
+      </div>
+    </div>
+
+    <div class="points">
+      <div>
+        <h3>The same machines as Terminal</h3>
+        <p><code>colima start</code>, <code>colima list</code> and <code>docker ps</code> see what the app sees. Nothing to import.</p>
+      </div>
+      <div>
+        <h3>Which Docker is <code>docker</code>?</h3>
+        <p>The app shows which machine <code>docker</code> in Terminal is using, and switches it in one click. It never switches on its own.</p>
+      </div>
+      <div>
+        <h3>No account, no licence</h3>
+        <p>No sign-in, nothing to register. Colima is open source and so is the app.</p>
+      </div>
+    </div>
+
+    <div class="frame shot">
+      <picture>
+        <source srcset="images/machines-dark.webp" media="(prefers-color-scheme: dark)">
+        <img src="images/machines-light.webp" width="1280" height="490" loading="lazy"
+             alt="The Machines page: a running machine called default and a stopped one called work, with the default machine's engine, CPUs, memory and disk.">
+      </picture>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="wrap">
+    <h2>Everything in the machine, one click away</h2>
+    <p class="intro">Containers, images, volumes and networks. Pods and services when the machine runs Kubernetes. Logs, files and a terminal for each one.</p>
+
+    <div class="grid">
+      <article class="card s7">
+        <h3>See what each machine costs your Mac</h3>
+        <p>Activity Monitor for machines: CPU and memory of the machine on your Mac, and the disk and memory used inside it.</p>
+        <div class="pic">
+          <picture>
+            <source srcset="images/stats-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="images/stats-light.webp" width="1280" height="922" loading="lazy"
+                 alt="Machine stats: CPU and memory graphs for the default machine, and disk and memory used inside it, next to a list of five machines.">
+          </picture>
+        </div>
+      </article>
+
+      <article class="card s5">
+        <h3>New machine, your sizes</h3>
+        <p>Pick CPUs, memory and disk, turn on Kubernetes if you need it. Creating a machine never switches your Docker.</p>
+        <div class="pic narrow">
+          <picture>
+            <source srcset="images/new-machine-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="images/new-machine-light.webp" width="450" height="636" loading="lazy"
+                 alt="The New Machine sheet with name, runtime, VM type, architecture, CPU, memory and disk sliders, and Kubernetes and Rosetta switches.">
+          </picture>
+        </div>
+      </article>
+
+      <article class="card s6">
+        <h3>Images, and what is inside them</h3>
+        <p>In use or unused, size and age, and a file browser for each image.</p>
+        <div class="pic">
+          <picture>
+            <source srcset="images/images-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="images/images-light.webp" width="1280" height="800" loading="lazy"
+                 alt="The Images page: images in use and unused with their sizes, and the files of the nginx image.">
+          </picture>
+        </div>
+      </article>
+
+      <article class="card s6">
+        <h3>Kubernetes, when you turn it on</h3>
+        <p>Pods and services of the machine, across namespaces, with the ones in trouble marked.</p>
+        <div class="pic">
+          <picture>
+            <source srcset="images/pods-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="images/pods-light.webp" width="1280" height="800" loading="lazy"
+                 alt="The Pods page listing pods in all namespaces, one of them in CrashLoopBackOff.">
+          </picture>
+        </div>
+      </article>
+
+      <article class="card s7">
+        <h3>A lighter engine, when your Mac can</h3>
+        <p>Krunkit gives memory the machine is not using back to your Mac. It is the default on Macs that can run it. Apple Virtualization is the other choice.</p>
+        <div class="pic">
+          <img src="images/krunkit-light.webp" width="1280" height="664" loading="lazy"
+               alt="A running machine whose engine reads Lightweight (Krunkit), with 2 CPUs, 4 GB memory and a 100 GB disk.">
+        </div>
+      </article>
+
+      <article class="card s5">
+        <h3>In the menu bar too</h3>
+        <p>Your machines and a Stop button, without opening the window.</p>
+        <div class="pic narrow">
+          <img src="images/menubar-light.webp" width="360" height="250" loading="lazy"
+               alt="The menu bar panel: default and work machines running, each with a Stop button, and Open Colima Desk, Settings and Quit.">
+        </div>
+      </article>
+    </div>
+
+    <p class="lead">Also inside: a Commands page, and <code>cdesk</code>, a small command line tool that ships with the app and uses the same backend (<code>cdesk machines</code>, <code>cdesk containers</code>, <code>--json</code>). Anything that deletes asks first.</p>
+  </section>
+
+  <!-- Band: install -->
+  <div class="band" id="install">
+    <section class="wrap in-band">
+      <h2>Install in three steps</h2>
+      <p class="intro">If something is missing, the app installs it with Homebrew when you press the button. Then it makes your first machine and shows each step as it happens.</p>
+
+      <ol class="steps">
+        <li><h3>Download</h3><p>Get Colima Desk from this page. Coming soon: the first public release is on its way.</p></li>
+        <li><h3>Open it</h3><p>The app checks for Colima, docker and Krunkit, and tells you what it found.</p></li>
+        <li><h3>Install, then create</h3><p>Press Install, then Create Default Machine: download, start the machine, start Docker, set up docker commands.</p></li>
+      </ol>
+
+      <div class="code">
+        <p class="label">Prefer Terminal? The Install button does the same as:</p>
+        <div class="codebox">
+          <pre><code id="brew">brew install colima docker krunkit</code></pre>
+          <button class="copy" type="button" data-copy="brew" hidden>Copy</button>
+        </div>
+      </div>
+
+      <!-- Slot: first-run picture (tool list with the Install button) goes here when the new screenshot arrives. -->
+      <div class="frame shot">
+        <img src="images/creating-light.webp" width="1280" height="496" loading="lazy"
+             alt="Creating the default machine: Linux image ready, starting the machine, then start Docker and set up docker commands, each with its own time.">
+      </div>
+    </section>
+  </div>
+
+  <!-- Compare -->
+  <section id="compare" class="wrap">
+    <h2>Other good apps</h2>
+    <p class="intro">We have not compared them in detail recently. Check their own pages for what they do today.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">App</th><th scope="col">A good choice when</th><th scope="col">What Colima Desk does differently</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row">Docker Desktop</th>
+            <td>You want the official app from the makers of Docker, with one engine that is always ready.</td>
+            <td>It is a window on Colima: separate machines, each with its own Docker, the same ones you use in Terminal. No account, no licence.</td>
+          </tr>
+          <tr>
+            <th scope="row">OrbStack</th>
+            <td>You want one always-on engine with Linux machines built in.</td>
+            <td>It uses Colima’s open-source machines, which you can also drive with <code>colima</code> alone. The app is free and open source.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">We do not say either is worse. If their trade-offs suit you better, use them. Their names belong to their owners. Colima Desk is not affiliated with Docker, Inc., OrbStack or the Colima project. <a href="https://github.com/abiosoft/colima">Colima</a> is an open-source project by its own authors.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Is it free?</summary>
+        <p>Yes. Free and open source under the MIT licence. No account, no licence key, no sign-in.</p>
+      </details>
+      <details>
+        <summary>Does it replace Colima?</summary>
+        <p>No. Colima does the work; Colima Desk is a window on it. Your <code>colima</code> and <code>docker</code> commands keep working the same way, with or without the app.</p>
+      </details>
+      <details>
+        <summary>What about the machines I already have?</summary>
+        <p>They show up as they are. The app reads the same machines as <code>colima list</code>. Creating a new one runs <code>colima start --activate=false</code>, so your Docker context only changes when you choose to switch.</p>
+      </details>
+      <details>
+        <summary>Krunkit or Apple Virtualization?</summary>
+        <p>Krunkit is the lightweight choice: it gives memory the machine is not using back to your Mac, and it is the default on Macs that can run it. Apple Virtualization is the other engine. You pick per machine.</p>
+      </details>
+      <details>
+        <summary>Do I need an account?</summary>
+        <p>No. Nothing to sign up for, nothing to sign in to.</p>
+      </details>
+      <details>
+        <summary>Is it open source? Where is the code?</summary>
+        <p>Yes, MIT. The code lives at <a href="https://github.com/manlybeachlabs/colima-desk?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=github">github.com/manlybeachlabs/colima-desk</a>, and the source goes public with the first release. It is an early release, so expect rough edges.</p>
+      </details>
+    </div>
+
+    <ul class="reqs" aria-label="Requirements">
+      <li><span>macOS</span><span>macOS 26 or later</span></li>
+      <li><span>Homebrew</span><span>for the one-press install</span></li>
+      <li><span>Colima</span><span>0.10.x</span></li>
+    </ul>
+  </section>
+
+  <!-- Closing -->
+  <section class="wrap closing">
+    <img class="logo" src="logo.svg" alt="" width="88" height="88" loading="lazy">
+    <h2>Your Colima machines, in a window.</h2>
+    <div class="buttons">
+      <span class="btn btn-primary" role="link" aria-disabled="true" title="The first public release is on its way">Download <small>coming soon</small></span>
+      <a class="btn btn-soft" href="#how">How it works</a>
+    </div>
+
+    <div class="maker">
+      <h2>Made by Manly Beach Labs</h2>
+      <p>More free apps for your Mac.</p>
+      <div class="links">
+        <a class="btn btn-soft" href="https://manlybeachlabs.com/?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=website">Website</a>
+        <a class="btn btn-soft" href="https://x.com/manlybeachlabs?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=x">Follow on X</a>
+        <a class="btn btn-soft" href="https://github.com/manlybeachlabs/calendar-desk">Calendar Desk</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/manlybeachlabs/colima-desk?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=github">GitHub</a>
+      <a href="https://manlybeachlabs.com/?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=apps">More free apps</a>
+    </div>
+    <p class="small">© 2026 Manly Beach Labs · MIT licence · Colima Desk is not affiliated with Docker, Inc., OrbStack or the Colima project. Docker and OrbStack are names of their owners.</p>
+  </div>
+</footer>
+
+<script>
+  // Optional: copy buttons. Without JS the command is still there to select.
+  if (navigator.clipboard) {
+    document.querySelectorAll('[data-copy]').forEach(function (b) {
+      b.hidden = false;
+      b.addEventListener('click', function () {
+        navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent).then(function () {
+          b.textContent = 'Copied';
+          setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+        });
+      });
+    });
+  }
+</script>
+</body>
+</html>
