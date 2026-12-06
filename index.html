@@ -4,18 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Colima Desk: free, open-source Docker on your Mac, with a real app</title>
-  <meta name="description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app. macOS today, Linux and Windows soon.">
+  <meta name="description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app for your Mac.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#141d1a" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://colima-desk.github.io/">
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colima Desk">
   <meta property="og:title" content="Colima Desk: free, open-source Docker. Now a joy to use.">
-  <meta property="og:description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app. macOS today, Linux and Windows soon.">
+  <meta property="og:description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app for your Mac.">
   <meta property="og:url" content="https://colima-desk.github.io/">
   <meta property="og:image" content="https://colima-desk.github.io/images/og.png">
   <meta property="og:image:width" content="1200">
@@ -24,7 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@manlybeachlabs">
   <meta name="twitter:title" content="Colima Desk: free, open-source Docker. Now a joy to use.">
-  <meta name="twitter:description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app. macOS today, Linux and Windows soon.">
+  <meta name="twitter:description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app for your Mac.">
   <meta name="twitter:image" content="https://colima-desk.github.io/images/og.png">
 </head>
 <body>
@@ -33,8 +36,10 @@
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="./" aria-label="Colima Desk, home">
-      <img src="logo.svg" alt="" width="24" height="24">
-      <span>Colima Desk</span>
+      <picture>
+        <source srcset="brand/logo-horizontal-reversed.svg" media="(prefers-color-scheme: dark)">
+        <img src="brand/logo-horizontal.svg" alt="" width="160" height="40">
+      </picture>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#features">Features</a>
@@ -51,17 +56,20 @@
 
   <!-- Hero -->
   <div class="wrap hero">
-    <img class="logo rise" src="logo.svg" alt="Colima Desk" width="128" height="128">
-    <p class="eyebrow rise rise-2">Free · Open source · macOS — Linux &amp; Windows coming soon</p>
-    <h1 class="rise rise-2">Free, open-source Docker. Now a joy to use.</h1>
-    <p class="sub rise rise-2">Colima runs Docker on your computer for free. Colima Desk wraps it in a beautiful native app: containers, images, machines and logs, one click away.</p>
-    <div class="buttons rise rise-3">
+    <picture>
+      <source srcset="brand/logo-reversed.svg" media="(prefers-color-scheme: dark)">
+      <img class="logo" src="brand/app-icon.svg" alt="Colima Desk" width="120" height="120">
+    </picture>
+    <p class="eyebrow">Free · Open source · for macOS</p>
+    <h1 >Free, open-source Docker. Now a joy to use.</h1>
+    <p class="sub">Colima runs Docker on your computer for free. Colima Desk wraps it in a beautiful native app: containers, images, machines and logs, one click away.</p>
+    <div class="buttons">
       <span class="btn btn-primary" role="link" aria-disabled="true" title="The first public release is on its way">Download for Mac <small>coming soon</small></span>
       <a class="btn btn-soft" href="#features">See what’s inside</a>
     </div>
-    <p class="note rise rise-3">Free and open source (MIT) from the first release. No account. No licence. No catch.</p>
+    <p class="note">Free and open source (MIT) from the first release. No account. No licence. No catch.</p>
 
-    <div class="frame rise rise-3">
+    <div class="frame">
       <picture>
         <source srcset="images/hero-dark.webp" media="(prefers-color-scheme: dark)">
         <img src="images/hero-light.webp" width="1280" height="800" fetchpriority="high"
@@ -166,21 +174,10 @@
 
       <div class="frame shot narrow-frame">
         <img src="images/creating-light.webp" width="950" height="370" loading="lazy"
-             alt="Creating the default machine: Linux image ready, starting the machine, then start Docker and set up docker commands, each with its own time.">
+             alt="Creating the default machine: VM image ready, starting the machine, then start Docker and set up docker commands, each with its own time.">
       </div>
     </section>
   </div>
-
-  <!-- Platforms -->
-  <section id="platforms" class="wrap">
-    <h2 class="small-h">Where it runs</h2>
-    <ul class="tiles">
-      <li><h3>macOS</h3><p>Available soon. macOS 26 or later.</p></li>
-      <li><h3>Linux</h3><p>Coming soon.</p></li>
-      <li><h3>Windows</h3><p>Coming soon.</p></li>
-    </ul>
-    <p class="fine">Follow <a href="https://x.com/manlybeachlabs?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=x">@manlybeachlabs</a> on X to hear first.</p>
-  </section>
 
   <!-- FAQ -->
   <section id="faq" class="wrap">
@@ -204,7 +201,7 @@
       </details>
       <details>
         <summary>What about Linux and Windows?</summary>
-        <p>They’re next. Follow <a href="https://x.com/manlybeachlabs?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=x">@manlybeachlabs</a> on X to hear when they land.</p>
+        <p>They’re on our list. Follow <a href="https://x.com/manlybeachlabs?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=x">@manlybeachlabs</a> on X to hear first.</p>
       </details>
       <details>
         <summary>Where’s the code?</summary>
@@ -221,7 +218,10 @@
 
   <!-- Closing -->
   <section class="wrap closing">
-    <img class="logo" src="logo.svg" alt="" width="88" height="88" loading="lazy">
+    <picture>
+      <source srcset="brand/logo-reversed.svg" media="(prefers-color-scheme: dark)">
+      <img class="logo" src="brand/app-icon.svg" alt="" width="120" height="120" loading="lazy">
+    </picture>
     <h2>Give Docker a home on your Mac.</h2>
     <p class="intro">Free, open source, and yours.</p>
     <div class="buttons">
@@ -250,7 +250,7 @@
       <a href="https://github.com/manlybeachlabs/colima-desk?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=github">GitHub</a>
       <a href="https://manlybeachlabs.com/?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=apps">More free apps</a>
     </div>
-    <p class="small">© 2026 Manly Beach Labs · MIT licence · Colima Desk is not affiliated with Docker, OrbStack or the Colima project. Docker and OrbStack are names of their owners. <a href="https://github.com/abiosoft/colima">Colima</a> is an open-source project by its own authors.</p>
+    <p class="small">© 2026 Manly Beach Labs · MIT licence · Colima Desk is an independent project and is not affiliated with the Colima project, Docker or OrbStack. Docker and OrbStack are names of their owners. <a href="https://github.com/abiosoft/colima">Colima</a> is an open-source project by its own authors.</p>
   </div>
 </footer>
 </body>

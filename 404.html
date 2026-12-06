@@ -6,13 +6,18 @@
   <title>Not found · Colima Desk</title>
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141d1a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/logo.svg" alt="" width="24" height="24"><span>Colima Desk</span></a>
+    <a class="brand" href="/"><picture><source srcset="/brand/logo-horizontal-reversed.svg" media="(prefers-color-scheme: dark)"><img src="/brand/logo-horizontal.svg" alt="" width="160" height="40"></picture></a>
     <nav class="nav" aria-label="Main">
       <a href="/#features">Features</a>
       <a href="/#install">Install</a>
@@ -22,7 +27,7 @@
 </header>
 <main class="wrap notfound">
   <div>
-    <img class="logo" src="/logo.svg" alt="" width="88" height="88" style="margin:0 auto 24px">
+    <picture><source srcset="/brand/logo-reversed.svg" media="(prefers-color-scheme: dark)"><img class="logo" src="/brand/app-icon.svg" alt="" width="120" height="120" style="margin:0 auto 24px"></picture>
     <h1>Nothing here.</h1>
     <p class="sub">This page has wandered off, like a stopped machine. The rest of the site is where you left it.</p>
     <div class="buttons"><a class="btn btn-primary" href="/">Back to Colima Desk</a></div>
