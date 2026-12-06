@@ -76,7 +76,7 @@ code, pre { font-family: var(--mono); }
 }
 .topbar .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: inline-flex; align-items: center; min-height: 44px; }
-.brand img { width: 160px; height: auto; }
+.brand img { width: 176px; height: auto; }
 .nav { display: flex; align-items: center; gap: 12px; font-size: 14px; }
 .nav a { color: var(--muted); text-decoration: none; transition: color .15s; display: inline-flex; align-items: center; min-height: 44px; }
 .nav a.icon { min-width: 44px; justify-content: center; }
