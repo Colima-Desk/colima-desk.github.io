@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Colima Desk</title>
+    <link>https://github.com/manlybeachlabs/colima-desk</link>
+    <description>Updates of Colima Desk</description>
+    <language>en</language>
+    <item>
+      <title>Colima Desk 0.2.2</title>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <sparkle:version>703</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Free, open-source Docker on your Mac, now a joy to use</h3><p>Colima Desk is a native Mac app for <a href="https://github.com/abiosoft/colima">Colima</a>, the free and open-source way to run Docker on macOS. Your machines, containers, Compose projects, images, volumes, networks and Kubernetes in one window, one click away. 0.2.2 is the first public release: signed and notarized by Apple, and it keeps itself up to date.</p><p>Free. No Colima yet? On first start Colima Desk installs <code>colima</code> and <code>docker</code> with Homebrew for you, and creates your first machine.</p><h3>New in 0.2.2</h3><ul><li><strong>🔄 Updates itself.</strong> Colima Desk checks once a day and installs new versions when you quit (signed with EdDSA through Sparkle 2). Switch it off in Settings &gt; General, or use <strong>Check for Updates…</strong> in the app and the menu bar.</li><li><strong>📌 docker stays on the machine you chose.</strong> After <strong>Use for docker commands</strong>, <code>docker</code> and <code>docker compose</code> in Terminal keep that Colima machine through stop, start, restart and edit. While it is stopped they fail on that machine's socket instead of quietly going to another engine, and Colima Desk shows a Start button.</li><li><strong>📋 Running containers in the menu bar.</strong> One submenu per Compose project and per container, with Open in Browser for each published port, Logs, Terminal, Restart and Stop. Each machine has its own submenu, so no single click stops it.</li><li><strong>🧹 Calmer lists.</strong> Stopped containers, unused images and volumes, empty networks and finished pods fold under one header at the end of each page, until you open it.</li><li><strong>🎨 Smaller touches.</strong> A round sidebar button beside the window buttons, an About page with Colima Desk first, and only Colima named across the app.</li></ul><h3>Native and local</h3><p>No Colima Desk account and no server of ours. Colima Desk runs the <code>colima</code>, <code>docker</code> and <code>kubectl</code> commands already on your Mac, against your own machines; nothing about your containers leaves your computer. Free and open source (MIT).</p><h3>Good to know</h3><p>Colima Desk needs macOS 26 and an Apple silicon Mac. It works with Colima 0.10 and its Apple Virtualization and Krunkit engines. Kubernetes uses Colima's built-in k3s (the first start downloads it). Colima Desk is an independent project and is not affiliated with the Colima project, Docker or OrbStack.</p><p><a href="https://github.com/manlybeachlabs/colima-desk#readme">Source and build instructions</a> · <a href="https://github.com/manlybeachlabs/colima-desk/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/manlybeachlabs/colima-desk/issues/new?labels=bug">Report a problem</a> · <a href="https://colima-desk.github.io/?utm_source=colima-desk&amp;utm_medium=github&amp;utm_campaign=release&amp;utm_content=website">colima-desk.github.io</a> · Made by <a href="https://manlybeachlabs.com/?utm_source=colima-desk&amp;utm_medium=github&amp;utm_campaign=release&amp;utm_content=website">Manly Beach Labs</a></p>]]></description>
+      <enclosure url="https://github.com/manlybeachlabs/colima-desk/releases/download/v0.2.2/Colima-Desk-0.2.2.dmg" length="18899522" type="application/x-apple-diskimage" sparkle:edSignature="QVDjYOZhJZJ7gjVEQVFMAmvnACOiJUxiWAiHH24dh9rL+PqGwfKnmX9nn4dG3UB+od7PGC9fuL8Fb+YRiEfYDw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: WauzMT2UOe7RJ9+mhhf00TFJ2Q+qJW1QOOZFSIoUOBqLN7hDLJtPLTPd291AhiElyunrVTkW3XC4JgMc3FsFCw==
+length: 4387
+-->
