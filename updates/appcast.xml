@@ -7,6 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates of Colima Desk</description>
     <language>en</language>
     <item>
+      <title>Colima Desk 0.2.3</title>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <sparkle:version>713</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Quit your way</h3><p>Colima Desk is a native Mac app for <a href="https://github.com/abiosoft/colima">Colima</a>, the free and open-source way to run Docker on macOS. Your machines, containers, Compose projects, images, volumes, networks and Kubernetes in one window, one click away. 0.2.3 is a small update: quitting now remembers what you want.</p><p>Already on 0.2.2? Colima Desk updates itself, or choose <strong>Check for Updates…</strong> in the app menu.</p><h3>New in 0.2.3</h3><ul><li><strong>🚪 Quit your way.</strong> When machines are running, quitting asks whether to stop them or keep them running. Tick <strong>Don't ask again</strong> and Colima Desk remembers; change it any time in <strong>Settings &gt; General &gt; Quitting</strong> (Ask every time, Stop the machines, Keep them running).</li><li><strong>🪶 A lighter app.</strong> The app bundle now holds only Colima Desk itself; the developer command line stays in the source for contributors.</li><li><strong>📖 A new home page.</strong> The README on GitHub is now a proper tour of the app, with pictures, an FAQ and what it does and does not send.</li></ul><h3>Native and local</h3><p>No Colima Desk account and no server of ours. Colima Desk runs the <code>colima</code>, <code>docker</code> and <code>kubectl</code> commands already on your Mac, against your own machines; nothing about your containers leaves your computer. Free and open source (MIT).</p><h3>Good to know</h3><p>Colima Desk needs macOS 26 and an Apple silicon Mac. It works with Colima 0.10 and its Apple Virtualization and Krunkit engines. Colima Desk is an independent project and is not affiliated with the Colima project or Docker.</p><p><a href="https://github.com/manlybeachlabs/colima-desk#readme">Source and build instructions</a> · <a href="https://github.com/manlybeachlabs/colima-desk/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/manlybeachlabs/colima-desk/issues/new?labels=bug">Report a problem</a> · <a href="https://colima-desk.github.io/?utm_source=colima-desk&amp;utm_medium=github&amp;utm_campaign=release&amp;utm_content=website">colima-desk.github.io</a> · Made by <a href="https://manlybeachlabs.com/?utm_source=colima-desk&amp;utm_medium=github&amp;utm_campaign=release&amp;utm_content=website">Manly Beach Labs</a></p>]]></description>
+      <enclosure url="https://github.com/manlybeachlabs/colima-desk/releases/download/v0.2.3/Colima-Desk-0.2.3.dmg" length="14264854" type="application/x-apple-diskimage" sparkle:edSignature="nJ+DbXOUBjBYI42qmQl8GY1dFsOZWUZ4BdX/GNY2wro/kONgpISWLZppMYzX2NMUf/3WLNXX8UURMJeNG5ARBw=="></enclosure>
+    </item>
+    <item>
       <title>Colima Desk 0.2.2</title>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <sparkle:version>703</sparkle:version>
@@ -17,6 +26,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WauzMT2UOe7RJ9+mhhf00TFJ2Q+qJW1QOOZFSIoUOBqLN7hDLJtPLTPd291AhiElyunrVTkW3XC4JgMc3FsFCw==
-length: 4387
+edSignature: 86JPx26ijHKYYHG2UwkN75sIA5WuvPxGqamDCDJ3inLBeZ9Qxi23+dJX8TGVsoQfkaOlv/24Kd+5qcM+z7GuCw==
+length: 7357
 -->
