@@ -111,11 +111,9 @@ h1 {
 }
 .btn-primary { background: var(--btn); color: #fff; border: 1px solid transparent; }
 .btn-primary:hover { background: var(--btn-hover); }
-.btn-primary[aria-disabled="true"] { cursor: default; }
-.btn-primary[aria-disabled="true"]:hover { background: var(--btn); }
+.btn .apple { width: 18px; height: 18px; margin-top: -3px; flex: none; }
 .btn-soft { background: var(--soft); color: var(--fg); border: 1px solid var(--line); }
 .btn-soft:hover { background: var(--soft-hover); }
-.btn small { font-size: 12px; font-weight: 500; padding: 3px 8px; border-radius: 99px; background: #ffffff2e; }
 .note { color: var(--muted); font-size: 13px; margin: 12px 0 0; }
 
 /* Framed product picture */
