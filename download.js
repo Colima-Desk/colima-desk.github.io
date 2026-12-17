@@ -92,7 +92,7 @@
       if (me.os === 'mac') {
         wrap.hidden = true;
         other = { text: 'Looking for Linux?', href: '#install' };
-        note.textContent = 'Version ' + v + ' · macOS 26 or later on Apple silicon · ';
+        note.textContent = 'Version ' + v + ' · macOS 14 or later on Apple silicon · ';
       } else if (me.os === 'linux') {
         mac.hidden = true;
         other = { text: 'Looking for the Mac app?', href: files.mac ? files.mac.browser_download_url : mac.href };
