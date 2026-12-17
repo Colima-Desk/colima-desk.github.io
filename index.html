@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Colima Desk: free, open-source Docker on your Mac, with a real app</title>
-  <meta name="description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app for your Mac.">
+  <title>Colima Desk: Docker and Kubernetes, local and remote, in one free desktop app</title>
+  <meta name="description" content="Docker and Kubernetes, local and remote, in one free, open-source desktop app. Your Colima machines, Docker hosts over SSH and any cluster. Mac and Linux.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141d1a" media="(prefers-color-scheme: dark)">
@@ -17,17 +17,17 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colima Desk">
-  <meta property="og:title" content="Colima Desk: free, open-source Docker. Now a joy to use.">
-  <meta property="og:description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app for your Mac.">
+  <meta property="og:title" content="Colima Desk: Docker and Kubernetes, local and remote, in one desktop app">
+  <meta property="og:description" content="Docker and Kubernetes, local and remote, in one free, open-source desktop app. Your Colima machines, Docker hosts over SSH and any cluster. Mac and Linux.">
   <meta property="og:url" content="https://colima-desk.github.io/">
   <meta property="og:image" content="https://colima-desk.github.io/images/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Colima Desk: free, open-source Docker. Now a joy to use. The app window with containers grouped by compose project.">
+  <meta property="og:image:alt" content="Colima Desk on the Mac: the Containers page, with containers grouped by Compose project and the details of the selected container, over a macOS wallpaper.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@manlybeachlabs">
-  <meta name="twitter:title" content="Colima Desk: free, open-source Docker. Now a joy to use.">
-  <meta name="twitter:description" content="Colima is the free, open-source way to run Docker. Colima Desk gives it a beautiful native app for your Mac.">
+  <meta name="twitter:title" content="Colima Desk: Docker and Kubernetes, local and remote, in one desktop app">
+  <meta name="twitter:description" content="Docker and Kubernetes, local and remote, in one free, open-source desktop app. Your Colima machines, Docker hosts over SSH and any cluster. Mac and Linux.">
   <meta name="twitter:image" content="https://colima-desk.github.io/images/og.png">
   <script defer src="https://u.manlybeachlabs.com/m.js" data-website-id="d4d83529-d4dd-4e4f-b19b-13399e417aa1" data-domains="colima-desk.github.io"></script>
 </head>
@@ -61,124 +61,225 @@
       <source srcset="brand/logo-reversed.svg" media="(prefers-color-scheme: dark)">
       <img class="logo" src="brand/app-icon.svg" alt="Colima Desk" width="120" height="120">
     </picture>
-    <p class="eyebrow">Free · Open source · for macOS</p>
-    <h1 >Free, open-source Docker. Now a joy to use.</h1>
-    <p class="sub">Colima runs Docker on your computer for free. Colima Desk wraps it in a beautiful native app: containers, images, machines and logs, one click away.</p>
-    <div class="buttons">
-      <a class="btn btn-primary" data-download data-umami-event="download" data-umami-event-platform="mac" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><svg class="apple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download for Mac</a>
-      <a class="btn btn-soft" href="#features">See what’s inside</a>
+    <p class="eyebrow">Free · Open source · macOS and Linux</p>
+    <h1>Docker and Kubernetes, local and remote, in one desktop app. <span>On the Mac and on Linux.</span></h1>
+    <p class="sub">Your Colima machines, the Docker engines already on your computer, Docker hosts over SSH and every Kubernetes cluster in your kubeconfig, in one calm window.</p>
+    <div class="dl" data-dl>
+      <div class="buttons">
+        <a class="btn btn-primary" data-dl-mac data-umami-event="download" data-umami-event-platform="mac" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><svg class="apple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download for Mac</a>
+        <span class="chooser" data-dl-linux-wrap>
+          <a class="btn btn-primary" data-dl-linux href="https://github.com/manlybeachlabs/colima-desk/releases/latest" aria-haspopup="true" aria-expanded="false">Download for Linux<svg class="caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></a>
+          <span class="menu" data-dl-menu hidden>
+            <a data-asset="deb" data-umami-event="download" data-umami-event-platform="deb" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><b>.deb</b><span>Ubuntu 22.04+, Debian 12+</span></a>
+            <a data-asset="rpm" data-umami-event="download" data-umami-event-platform="rpm" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><b>.rpm</b><span>Fedora 38+ and other rpm systems</span></a>
+            <a data-asset="appimage" data-umami-event="download" data-umami-event-platform="appimage" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><b>AppImage</b><span>Any other distribution, no install</span></a>
+          </span>
+        </span>
+        <a class="btn btn-soft" href="#features">See what’s inside</a>
+      </div>
+      <p class="note" data-dl-note>macOS 26 or later on Apple silicon · Ubuntu 22.04+, Debian 12+, Fedora 38+ and others on x86_64. No account. No licence. No catch.</p>
     </div>
-    <p class="note">macOS 26 or later on Apple silicon. No account. No licence. No catch.</p>
 
-    <div class="frame">
+    <div class="hero-shot">
       <picture>
-        <source srcset="images/hero-dark.webp" media="(prefers-color-scheme: dark)">
-        <img src="images/hero-light.webp" width="1280" height="800" fetchpriority="high"
-             alt="The Colima Desk window: containers grouped by compose project (blog, metrics, shop) on the left, the files inside the selected container on the right.">
+        <source srcset="images/shot-containers-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-containers-light.webp" width="2000" height="1420" fetchpriority="high"
+             alt="The Colima Desk window on the Containers page: the sidebar with the connection’s pages, containers grouped by Compose project with a running count, and the details of the selected container.">
       </picture>
     </div>
+    <p class="cap">The pictures on this page show the Mac app over test data, not a real machine or cluster.</p>
   </div>
 
-  <!-- Why Colima -->
+  <!-- Why -->
   <section id="why" class="wrap">
-    <h2>Docker, without the strings</h2>
-    <p class="intro">Colima is the free, open-source way to run Docker. No sign-up, no seat licence, no trial. Colima Desk keeps it that way, and makes it feel at home on your Mac.</p>
+    <h2>Free, open, and nothing locked in</h2>
+    <p class="intro">Colima runs Docker on your computer in a small Linux virtual machine. Colima Desk is the app on top of it, and it opens the other engines, hosts and clusters you work with too.</p>
 
     <div class="points">
       <div>
         <h3>Free. For real.</h3>
-        <p>Use it at home, at work, in a team of one or a thousand. MIT licence, no account.</p>
+        <p>MIT licence, for any use: at home, at work, in a team of one or a thousand. No account, no telemetry.</p>
       </div>
       <div>
-        <h3>Your machines, your way</h3>
-        <p>Spin up a machine for everyday work and another for the big project. Give each the CPUs and memory it needs, start one, stop the other.</p>
+        <h3>Your own tools, driven</h3>
+        <p>It runs the same <code>colima</code>, Docker Engine and <code>kubectl</code> you already use. Machines you made with <code>colima</code> are already here.</p>
       </div>
       <div>
-        <h3>Works with your Terminal</h3>
-        <p>Every machine you made with <code>colima</code> is already here, and everything you make here works with <code>colima</code> and <code>docker</code>. Switch which machine <code>docker</code> talks to in one click.</p>
+        <h3>Nothing locked in</h3>
+        <p>Everything it does is something you could have typed yourself. Stop using it and your machines, images, volumes and clusters are exactly where they were.</p>
       </div>
-    </div>
-
-    <div class="frame shot">
-      <picture>
-        <source srcset="images/machines-dark.webp" media="(prefers-color-scheme: dark)">
-        <img src="images/machines-light.webp" width="1280" height="490" loading="lazy"
-             alt="The Machines page: a running machine called default and a stopped one called work, with the default machine's engine, CPUs, memory and disk.">
-      </picture>
     </div>
   </section>
 
   <!-- Features -->
   <section id="features" class="wrap">
-    <h2>Everything you run, one click away</h2>
-    <p class="intro">Containers grouped by compose project. Logs, files and a terminal for each one. Images, volumes, networks, and Kubernetes when you want it.</p>
+    <h2>Everything you run, in one window</h2>
+    <p class="intro">Local engines, Docker hosts over SSH and Kubernetes clusters, side by side. Each connection opens in a window of its own, so production and your laptop never share a screen by accident.</p>
 
-    <div class="grid">
-      <article class="card s7">
-        <h3>Know what every machine costs</h3>
-        <p>Live CPU, memory and disk for each machine, right beside your Mac’s own.</p>
-        <div class="pic w-512">
-          <picture><source srcset="images/stats-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/stats-light.webp" width="1024" height="650" loading="lazy" alt="Machine stats: live CPU and memory graphs for the default machine on your Mac, and the disk and memory used inside it."></picture>
-        </div>
-      </article>
-      <article class="card s5">
-        <h3>New machine, made to measure</h3>
-        <p>Pick CPUs, memory and disk. Turn on Kubernetes with one switch.</p>
-        <div class="pic w-360">
-          <picture><source srcset="images/new-machine-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/new-machine-light.webp" width="940" height="1200" loading="lazy" alt="The New Machine sheet: name, runtime, VM type, architecture, CPU, memory and disk sliders, and Kubernetes and Rosetta switches."></picture>
-        </div>
-      </article>
-      <article class="card s6">
-        <h3>Images, inside and out</h3>
-        <p>See what’s in use, what’s taking space, and browse the files in any image.</p>
-        <div class="pic w-590">
-          <picture><source srcset="images/images-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/images-light.webp" width="590" height="330" loading="lazy" alt="The Images page: images in use with their sizes, next to the files inside the selected image."></picture>
-        </div>
-      </article>
-      <article class="card s6">
-        <h3>Kubernetes, built in</h3>
-        <p>Pods and services across namespaces, with trouble flagged at a glance.</p>
-        <div class="pic w-340">
-          <picture><source srcset="images/pods-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/pods-light.webp" width="340" height="420" loading="lazy" alt="The Pods list across all namespaces, with one pod in CrashLoopBackOff flagged in red."></picture>
-        </div>
-      </article>
-      <article class="card s7">
-        <h3>Easy on memory</h3>
-        <p>With the Krunkit engine, memory your machine isn’t using goes back to your Mac. On by default where your Mac supports it.</p>
-        <div class="pic w-470 dim">
-          <img src="images/krunkit-light.webp" width="940" height="380" loading="lazy" alt="A running machine’s details: engine Lightweight (Krunkit), 2 CPUs, 4 GB memory and a 100 GB disk.">
-        </div>
-      </article>
-      <article class="card s5">
-        <h3>Right in your menu bar</h3>
-        <p>See your machines and start or stop them without opening the window.</p>
-        <div class="pic w-300">
-          <picture><source srcset="images/menubar-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/menubar-light.webp" width="600" height="365" loading="lazy" alt="The menu bar panel: default running with a Stop button, work starting, then Open Colima Desk, Settings and Quit."></picture>
-        </div>
-      </article>
+    <div class="feat">
+      <h3>Connections: local and remote</h3>
+      <p>Colima machines on this computer, the Docker engines you already have (Docker Desktop, OrbStack, Podman, rootless Docker and others), Docker hosts over SSH or TLS, and any cluster in your kubeconfig. Tag and search dozens of hosts, and run a prune, a pull or a restart on several of them at once.</p>
+      <picture>
+        <source srcset="images/shot-manager-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-manager-light.webp" width="2000" height="1493" loading="lazy" decoding="async"
+             alt="The Connection Manager: the actions Run Colima on this computer, Use an engine you already have and Connect to a remote host, and the list of connections with engines found on this computer.">
+      </picture>
     </div>
 
-    <p class="lead">Plus a Commands page for ready-to-copy <code>colima</code> and <code>docker</code> commands.</p>
+    <div class="feat">
+      <h3>Containers, sorted for you</h3>
+      <p>Grouped by Compose project, with what is running first. Info, Stats, Logs, Terminal and Files for each container, and the same pages on a remote Docker host. Follow logs live, search them, then copy or save.</p>
+      <picture>
+        <source srcset="images/shot-logs-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-logs-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="The Logs tab of a container: timestamped lines, the search field and the follow, timestamps, pause, copy and save buttons.">
+      </picture>
+    </div>
+
+    <div class="feat">
+      <h3>Kubernetes, for any cluster</h3>
+      <p>EKS, GKE, AKS, k3s on a server, or your company’s cluster behind a sign-in. Pods, Workloads, Services, Ingresses, ConfigMaps, Secrets, Nodes and Events, built to stay fast on a cluster with 1,550 pods in more than 50 namespaces. Failing pods are marked, and Secrets show only their keys until you press Show.</p>
+      <div class="duo">
+        <picture>
+        <source srcset="images/shot-kube-overview-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-kube-overview-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="Overview of a Kubernetes cluster with 1,550 pods: namespaces, pods running, and the Cluster health card with nodes ready, CPU and memory in use, workloads ready, failing pods and the workloads not ready.">
+      </picture>
+        <picture>
+        <source srcset="images/shot-kube-pods-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-kube-pods-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="The Pods page: the namespace picker, search and the 48 failing filter above the pod list, and the Logs tab of the selected pod.">
+      </picture>
+      </div>
+    </div>
+
+    <div class="duo feats">
+      <div class="feat">
+        <h3>Colima machines, without the flags</h3>
+        <p>Create a machine from a sheet instead of a command line: CPUs, memory, disk, engine and Kubernetes. Start, stop or edit it and watch Colima’s own progress.</p>
+        <picture>
+        <source srcset="images/shot-machines-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-machines-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="The Machines page: the machines with their state and engine, and the details of the selected machine.">
+      </picture>
+      </div>
+      <div class="feat">
+        <h3>Images, volumes and networks</h3>
+        <p>Pull with Docker Hub search, see which containers use each image, and prune what you no longer need. Anything still in use is protected.</p>
+        <picture>
+        <source srcset="images/shot-images-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-images-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="The Images page: images with their tags and sizes, and the details of the selected image.">
+      </picture>
+      </div>
+      <div class="feat">
+        <h3>See what uses your computer</h3>
+        <p>The Activity Monitor shows every machine and its running containers, with CPU, memory, network and disk figures that refresh every second.</p>
+        <picture>
+        <source srcset="images/shot-monitor-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-monitor-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="The Activity Monitor: the machine with its running containers indented under it, each with CPU, memory, network and disk figures.">
+      </picture>
+      </div>
+      <div class="feat">
+        <h3>Commands you can copy</h3>
+        <p>Pick an engine with <b>Use for docker commands</b> and <code>docker</code> in your terminal talks to it. The Commands page has the lines to copy.</p>
+        <picture>
+        <source srcset="images/shot-commands-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot-img" src="images/shot-commands-light.webp" width="2000" height="1420" loading="lazy" decoding="async"
+             alt="The Commands page: the lines to copy for docker, docker compose and DOCKER_HOST.">
+      </picture>
+      </div>
+    </div>
+
+    <div class="points more">
+      <div>
+        <h3>Always within reach</h3>
+        <p>A small llama in the Mac menu bar, an icon in the Linux system tray. See what runs, start or stop a machine, open a saved connection. Turn on Start at login and it is there when you sign in.</p>
+      </div>
+      <div>
+        <h3>Light or dark</h3>
+        <p>It follows your system, on both the Mac and Linux.</p>
+      </div>
+      <div>
+        <h3>New versions</h3>
+        <p>Download newer versions from the Releases page. Automatic updates are coming in a following version. On Linux, the .deb and .rpm are replaced by your package manager.</p>
+      </div>
+    </div>
   </section>
 
   <!-- Band: install -->
   <div class="band" id="install">
     <section class="wrap in-band">
-      <h2>Up and running in three steps</h2>
-      <p class="intro">New to Colima? No problem. One press installs what’s missing with Homebrew, then builds your first machine while you watch.</p>
+      <h2>Up and running in minutes</h2>
+      <p class="intro">New to Colima? No problem. If Colima is missing, the app says so and offers to install it. Nothing is installed until you press the button.</p>
 
+      <h3 class="os">On the Mac</h3>
       <ol class="steps">
-        <li><h3>Download</h3><p>Grab the disk image, open it and drag Colima Desk to Applications.</p></li>
-        <li><h3>Open</h3><p>It checks for Colima, docker and Krunkit, and tells you what’s missing.</p></li>
-        <li><h3>Press Create</h3><p>Colima Desk installs what’s missing with Homebrew, then makes your first machine. You see every step as it happens.</p></li>
+        <li><h4>Download</h4><p>Grab the disk image, open it and move Colima Desk to Applications.</p></li>
+        <li><h4>Open</h4><p>It checks for Colima and offers to install it, with Homebrew when you have it.</p></li>
+        <li><h4>Create a machine</h4><p>One click, or the sheet if you want to choose the CPUs, memory and disk. Then start it.</p></li>
       </ol>
 
-      <div class="frame shot narrow-frame">
-        <img src="images/creating-light.webp" width="950" height="370" loading="lazy"
-             alt="Creating the default machine: VM image ready, starting the machine, then start Docker and set up docker commands, each with its own time.">
+      <h3 class="os">On Linux</h3>
+      <p class="os-sub">Three packages for x86_64, built on Ubuntu 22.04 so they install there and on anything newer. Pick the one for your system.</p>
+      <div class="installs">
+        <div>
+          <h4>Ubuntu 22.04+, Debian 12+</h4>
+<pre><code>curl -LO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.0</span>/colima-desk_<span data-v>0.3.0</span>_amd64.deb
+sudo apt install ./colima-desk_<span data-v>0.3.0</span>_amd64.deb</code></pre>
+        </div>
+        <div>
+          <h4>Fedora 38+ and other rpm systems</h4>
+<pre><code>curl -LO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.0</span>/colima-desk-<span data-v>0.3.0</span>-1.x86_64.rpm
+sudo dnf install ./colima-desk-<span data-v>0.3.0</span>-1.x86_64.rpm</code></pre>
+        </div>
+        <div>
+          <h4>Any other distribution (AppImage)</h4>
+<pre><code>curl -LO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.0</span>/Colima-Desk-<span data-v>0.3.0</span>-x86_64.AppImage
+chmod +x Colima-Desk-<span data-v>0.3.0</span>-x86_64.AppImage
+./Colima-Desk-<span data-v>0.3.0</span>-x86_64.AppImage</code></pre>
+        </div>
       </div>
+      <p class="os-sub">Then open <b>Colima Desk</b> from your applications menu, or run <code>colima-desk</code>. To check a download: <code>sha256sum -c SHA256SUMS --ignore-missing</code>.</p>
     </section>
   </div>
+
+  <!-- Switching -->
+  <section id="switch" class="wrap">
+    <h2>Coming from Docker Desktop or OrbStack?</h2>
+    <p class="intro">Keep your <code>docker</code> and <code>docker compose</code>, your Dockerfiles and your Compose files. Only the engine underneath changes, and it is free for any use.</p>
+
+    <ol class="steps four">
+      <li><h4>Install and create</h4><p>Install Colima Desk, then create a machine in one click and start it.</p></li>
+      <li><h4>Copy what you have</h4><p>Keep the old app running and choose <b>Review and copy…</b> on the Overview card. Images, volumes and containers are copied. The old app is only read.</p></li>
+      <li><h4>Point docker at it</h4><p>Choose <b>Use for docker commands</b>. It switches your Docker context, and <code>docker context ls</code> shows them all.</p></li>
+      <li><h4>Quit the old app</h4><p>Run <code>docker ps</code> as usual. To go back, the old app’s context is still there.</p></li>
+    </ol>
+    <p class="lead">See the <a href="https://github.com/manlybeachlabs/colima-desk?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=compare#replace-docker-desktop-or-orbstack">side-by-side comparison</a>, with what the others offer that Colima Desk does not.</p>
+  </section>
+
+  <!-- Rust -->
+  <section id="rust" class="wrap">
+    <h2>Rebuilt in Rust, for the Mac and Linux</h2>
+    <p class="intro">Colima Desk 0.1 and 0.2 were a Mac app in Swift. People asked for Linux, and a SwiftUI app cannot run there. We chose one codebase for both. Version 0.3 is written in Rust and draws its windows on the GPU with GPUI, from the team behind the Zed editor.</p>
+
+    <div class="points">
+      <div>
+        <h3>Linux, first class</h3>
+        <p>Not a port: the same pages and the same features as on the Mac, with a tray icon, Start at login and desktop notifications.</p>
+      </div>
+      <div>
+        <h3>Fast on big lists</h3>
+        <p>Only the rows on screen are built, so 1,500 pods or thousands of log lines scroll smoothly.</p>
+      </div>
+      <div>
+        <h3>Here for the long run</h3>
+        <p>One language, one test suite, one release pipeline. A fix lands on both systems at once, and the project stays small enough for a few people to look after for years.</p>
+      </div>
+    </div>
+    <p class="lead">What stays the same: no account, no server, no telemetry, your own <code>colima</code>, <code>docker</code> and <code>kubectl</code>, and MIT for any use.</p>
+  </section>
 
   <!-- FAQ -->
   <section id="faq" class="wrap">
@@ -186,23 +287,31 @@
     <div class="faq">
       <details>
         <summary>Is it really free?</summary>
-        <p>Yes. Colima and Colima Desk are both free and open source (MIT). No account, no licence key, no trial.</p>
+        <p>Yes. Colima and Colima Desk are both free and open source (MIT), for personal and commercial use alike. No account, no licence key, no trial, no telemetry.</p>
       </details>
       <details>
         <summary>Do I need to know Colima?</summary>
-        <p>No. Colima Desk installs it for you and makes your first machine. Already use Colima? All your machines are already here.</p>
+        <p>No. If Colima is missing, the app says so and offers to install it, and you can create your first machine in one click. Already use Colima? All your machines are already here.</p>
+      </details>
+      <details>
+        <summary>Does it work on Linux?</summary>
+        <p>Yes, since version 0.3: a .deb for Ubuntu 22.04+ and Debian 12+, an .rpm for Fedora 38+, and an AppImage for the rest, all for x86_64. Same pages, same features as on the Mac.</p>
+      </details>
+      <details>
+        <summary>What about Windows?</summary>
+        <p>Not yet. Follow <a href="https://x.com/manlybeachlabs?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=x">@manlybeachlabs</a> on X for news.</p>
+      </details>
+      <details>
+        <summary>I use Colima Desk 0.2.3. How do I move to 0.3?</summary>
+        <p>Download 0.3 from the buttons above or the <a href="https://github.com/manlybeachlabs/colima-desk/releases/latest">Releases page</a> and move it to Applications over the old app. It replaces 0.2.3 in place. The updater in 0.2.3 will offer the move once the new app can update itself, in a coming version. Your machines, containers, images and volumes live in Colima and Docker, so they stay exactly as they are. Settings start from their defaults, so look them over once.</p>
       </details>
       <details>
         <summary>How is this different from Docker Desktop or OrbStack?</summary>
-        <p>They are great apps with one engine for everything. Colima gives you separate, lightweight machines you can size, start and stop on their own, all free and open source. Colima Desk gives them a home. Pick what fits how you work.</p>
+        <p>They are good apps. Colima Desk drives a real Docker Engine through Colima, with separate machines you can size, start and stop on their own, and it also opens remote Docker hosts and any Kubernetes cluster in one window. It is free and open source for any use. Docker Desktop also runs on Windows and has extensions; OrbStack runs full Linux machines and supports Intel Macs. Pick what fits how you work.</p>
       </details>
       <details>
-        <summary>Krunkit or Apple Virtualization?</summary>
-        <p>Krunkit by default where your Mac supports it: it hands memory it isn’t using back to your Mac. Apple Virtualization is one click away, per machine.</p>
-      </details>
-      <details>
-        <summary>What about Linux and Windows?</summary>
-        <p>They’re on our list. Follow <a href="https://x.com/manlybeachlabs?utm_source=colima-desk&amp;utm_medium=website&amp;utm_campaign=landing&amp;utm_content=x">@manlybeachlabs</a> on X to hear first.</p>
+        <summary>Does it send any data?</summary>
+        <p>No telemetry, no analytics and no account: Colima Desk has no server of its own. It runs your own <code>colima</code>, <code>kubectl</code> and <code>ssh</code>, and talks to each Docker engine directly.</p>
       </details>
       <details>
         <summary>Where’s the code?</summary>
@@ -211,9 +320,12 @@
     </div>
 
     <ul class="reqs" aria-label="Requirements">
-      <li><span>macOS</span><span>macOS 26 or later, Apple silicon</span></li>
-      <li><span>Homebrew</span><span>the app uses it to install Colima for you</span></li>
-      <li><span>Colima</span><span>Colima 0.10 (installed for you)</span></li>
+      <li><span>Mac</span><span>macOS 26 or later, Apple silicon</span></li>
+      <li><span>Linux</span><span>Ubuntu 22.04+, Debian 12+, Fedora 38+ and others, x86_64</span></li>
+      <li><span>Linux desktop</span><span>Wayland or X11 with Vulkan graphics (Mesa is enough)</span></li>
+      <li><span>Colima machines on Linux</span><span>KVM, with your user in the <code>kvm</code> group</span></li>
+      <li><span>Remote hosts</span><span><code>ssh</code> (openssh-client)</span></li>
+      <li><span>Colima</span><span>Colima 0.10 (the app offers to install it)</span></li>
     </ul>
   </section>
 
@@ -223,11 +335,22 @@
       <source srcset="brand/logo-reversed.svg" media="(prefers-color-scheme: dark)">
       <img class="logo" src="brand/app-icon.svg" alt="" width="120" height="120" loading="lazy">
     </picture>
-    <h2>Give Docker a home on your Mac.</h2>
-    <p class="intro">Free, open source, and yours.</p>
-    <div class="buttons">
-      <a class="btn btn-primary" data-download data-umami-event="download" data-umami-event-platform="mac" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><svg class="apple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download for Mac</a>
-      <a class="btn btn-soft" href="#features">See what’s inside</a>
+    <h2>Give your Docker and Kubernetes a home.</h2>
+    <p class="intro">Free, open source, and yours. On the Mac and on Linux.</p>
+    <div class="dl" data-dl>
+      <div class="buttons">
+        <a class="btn btn-primary" data-dl-mac data-umami-event="download" data-umami-event-platform="mac" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><svg class="apple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download for Mac</a>
+        <span class="chooser" data-dl-linux-wrap>
+          <a class="btn btn-primary" data-dl-linux href="https://github.com/manlybeachlabs/colima-desk/releases/latest" aria-haspopup="true" aria-expanded="false">Download for Linux<svg class="caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></a>
+          <span class="menu" data-dl-menu hidden>
+            <a data-asset="deb" data-umami-event="download" data-umami-event-platform="deb" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><b>.deb</b><span>Ubuntu 22.04+, Debian 12+</span></a>
+            <a data-asset="rpm" data-umami-event="download" data-umami-event-platform="rpm" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><b>.rpm</b><span>Fedora 38+ and other rpm systems</span></a>
+            <a data-asset="appimage" data-umami-event="download" data-umami-event-platform="appimage" href="https://github.com/manlybeachlabs/colima-desk/releases/latest"><b>AppImage</b><span>Any other distribution, no install</span></a>
+          </span>
+        </span>
+        <a class="btn btn-soft" href="#features">See what’s inside</a>
+      </div>
+      <p class="note" data-dl-note>macOS 26 or later on Apple silicon · Ubuntu 22.04+, Debian 12+, Fedora 38+ and others on x86_64.</p>
     </div>
 
     <div class="maker">
