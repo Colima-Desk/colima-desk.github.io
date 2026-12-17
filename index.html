@@ -203,7 +203,7 @@
       </div>
       <div>
         <h3>New versions</h3>
-        <p>Download newer versions from the Releases page. Automatic updates are coming in a following version. On Linux, the .deb and .rpm are replaced by your package manager.</p>
+        <p>From 0.3.1 it updates itself, with a Software Update window like Sparkle's. Every update is signed and checked before it is installed. The .deb and .rpm install through apt or dnf.</p>
       </div>
     </div>
   </section>
@@ -303,7 +303,7 @@ chmod +x Colima-Desk-<span data-v>0.3.0</span>-x86_64.AppImage
       </details>
       <details>
         <summary>I use Colima Desk 0.2.3. How do I move to 0.3?</summary>
-        <p>Download 0.3 from the buttons above or the <a href="https://github.com/manlybeachlabs/colima-desk/releases/latest">Releases page</a> and move it to Applications over the old app. It replaces 0.2.3 in place. The updater in 0.2.3 will offer the move once the new app can update itself, in a coming version. Your machines, containers, images and volumes live in Colima and Docker, so they stay exactly as they are. Settings start from their defaults, so look them over once.</p>
+        <p>Download 0.3 from the buttons above or the <a href="https://github.com/manlybeachlabs/colima-desk/releases/latest">Releases page</a> and move it to Applications over the old app. It replaces 0.2.3 in place. The updater in 0.2.3 will offer the move itself once 0.3 has proven its own updates. Your machines, containers, images and volumes live in Colima and Docker, so they stay exactly as they are. Settings start from their defaults, so look them over once.</p>
       </details>
       <details>
         <summary>How is this different from Docker Desktop or OrbStack?</summary>
@@ -311,7 +311,7 @@ chmod +x Colima-Desk-<span data-v>0.3.0</span>-x86_64.AppImage
       </details>
       <details>
         <summary>Does it send any data?</summary>
-        <p>No telemetry, no analytics and no account: Colima Desk has no server of its own. It runs your own <code>colima</code>, <code>kubectl</code> and <code>ssh</code>, and talks to each Docker engine directly.</p>
+        <p>No telemetry, no analytics and no account: Colima Desk has no server of its own. It runs your own <code>colima</code>, <code>kubectl</code> and <code>ssh</code>, and talks to each Docker engine directly. Once a day it checks this project's GitHub Releases for a new version; you can turn that off in Settings.</p>
       </details>
       <details>
         <summary>Where’s the code?</summary>
