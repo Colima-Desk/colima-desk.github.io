@@ -24,7 +24,12 @@
       });
 
       if (!newest || newest.indexOf('https://github.com/manlybeachlabs/colima-desk/releases/download/') !== 0) return;
-      Array.prototype.forEach.call(links, function (link) { link.href = newest; });
+      // The release tag (…/releases/download/<tag>/<file>) goes with the Umami download event.
+      var tag = newest.split('/')[7];
+      Array.prototype.forEach.call(links, function (link) {
+        link.href = newest;
+        if (tag) link.setAttribute('data-umami-event-version', tag);
+      });
     })
     .catch(function () {});
 })();
