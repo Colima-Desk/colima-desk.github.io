@@ -7,6 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates of Colima Desk</description>
     <language>en</language>
     <item>
+      <title>Colima Desk 0.3.2</title>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <sparkle:version>1266</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Colima Desk 0.3: rebuilt, on the Mac and Linux</h3><p>Colima Desk 0.3 is a new app, rebuilt in Rust. Your machines, containers, images and volumes live in Colima and Docker and stay as they are; your update settings carry over. Look over Settings once after the update.</p><h3>New since 0.2.3</h3><ul><li><strong>☸️ Kubernetes for real clusters.</strong> Pods, Workloads, Services, Ingresses, ConfigMaps, Secrets, Nodes and Events for any cluster in your kubeconfig. Pod detail with Info, Logs, Exec, Events, YAML and Stats; port forwarding, restart, scale and delete. Clusters with a sign-in (OIDC) work.</li><li><strong>🌐 Local and remote in one place.</strong> The Connection Manager finds the engines on this Mac (Docker Desktop, OrbStack, Podman and others) and adds Docker hosts over SSH or TLS and Kubernetes clusters, each in its own window.</li><li><strong>📋 Copy from Docker Desktop or OrbStack.</strong> Images, volumes and containers move to Colima in a few minutes.</li><li><strong>🔄 Updates, as before.</strong> Colima Desk checks once a day and shows what is new, with <strong>Install Update</strong>, <strong>Remind Me Later</strong> and <strong>Skip This Version</strong>. Every update is signed with the same key as 0.2's.</li><li><strong>🐧 Also on Linux.</strong> A .deb, an .rpm and an AppImage, from the same code.</li></ul><h3>Local, no account</h3><p>No Colima Desk account and no server of ours. Colima Desk runs the <code>colima</code>, <code>docker</code> and <code>kubectl</code> commands already on your Mac; nothing about your containers or clusters leaves it. Free and open source (MIT).</p><p><a href="https://github.com/manlybeachlabs/colima-desk/releases/tag/v0.3.2">What is new in detail</a> · <a href="https://github.com/manlybeachlabs/colima-desk/issues/new?labels=bug">Report a problem</a></p>]]></description>
+      <enclosure url="https://github.com/manlybeachlabs/colima-desk/releases/download/v0.3.2/Colima-Desk-0.3.2-macOS-Apple-silicon.dmg" length="21015297" type="application/x-apple-diskimage" sparkle:edSignature="68xNRf8eksBElol3t9hKNS1l3VBpqz5pmMYXEmCyPIpbFCvZurHhky2ys5SvUBVYMhoGrVnvuNVpR90mhPodCw=="></enclosure>
+    </item>
+    <item>
       <title>Colima Desk 0.2.3</title>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <sparkle:version>713</sparkle:version>
@@ -26,6 +35,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 86JPx26ijHKYYHG2UwkN75sIA5WuvPxGqamDCDJ3inLBeZ9Qxi23+dJX8TGVsoQfkaOlv/24Kd+5qcM+z7GuCw==
-length: 7357
+edSignature: eh9GeESpssAai/fLhvHMeFcj2+UK0pZk3k/KHS8KWWjvg/NoxgcO2qf4i/d7lSd2KeAWJAPfQoUYk3vOkukGBg==
+length: 9875
 -->
