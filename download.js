@@ -1,8 +1,8 @@
 // Download buttons: point them at the newest release on GitHub, for the visitor's system.
 //
 // - Reads https://api.github.com/repos/manlybeachlabs/colima-desk/releases/latest (no token) and
-//   picks the files by name: Colima-Desk-<v>.dmg, colima-desk_<v>_amd64.deb,
-//   colima-desk-<v>-1.x86_64.rpm, Colima-Desk-<v>-x86_64.AppImage.
+//   picks the files by name: Colima-Desk-<v>-macOS-Apple-silicon.dmg, -Ubuntu-Debian-x86_64.deb,
+//   -Fedora-x86_64.rpm, -Linux-x86_64.AppImage (0.3.1 and earlier: the older names, still matched).
 // - Mac visitors get "Download for Mac"; Linux visitors get "Download for Linux" with a small
 //   chooser (.deb, .rpm, AppImage); anyone else (Windows, phones) sees both buttons.
 // - Any failure leaves the page as it is: the buttons keep their link to the latest release.
@@ -41,10 +41,11 @@
       if (a && a.name && a.browser_download_url && a.browser_download_url.indexOf(DL) === 0) byName[a.name] = a;
     });
     var files = {
-      mac: byName['Colima-Desk-' + v + '.dmg'],
-      deb: byName['colima-desk_' + v + '_amd64.deb'],
-      rpm: byName['colima-desk-' + v + '-1.x86_64.rpm'],
-      appimage: byName['Colima-Desk-' + v + '-x86_64.AppImage']
+      // 0.3.2 and later name the system; 0.3.1 and earlier used the package tools' names.
+      mac: byName['Colima-Desk-' + v + '-macOS-Apple-silicon.dmg'] || byName['Colima-Desk-' + v + '.dmg'],
+      deb: byName['Colima-Desk-' + v + '-Ubuntu-Debian-x86_64.deb'] || byName['colima-desk_' + v + '_amd64.deb'],
+      rpm: byName['Colima-Desk-' + v + '-Fedora-x86_64.rpm'] || byName['colima-desk-' + v + '-1.x86_64.rpm'],
+      appimage: byName['Colima-Desk-' + v + '-Linux-x86_64.AppImage'] || byName['Colima-Desk-' + v + '-x86_64.AppImage']
     };
     var me = detect();
 
