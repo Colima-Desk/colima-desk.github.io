@@ -222,26 +222,36 @@
       </ol>
 
       <h3 class="os">On Linux</h3>
-      <p class="os-sub">Three packages for x86_64, built on Ubuntu 22.04 so they install there and on anything newer. Pick the one for your system.</p>
+      <p class="os-sub">Three files for x86_64. Pick the one for your system, paste its lines into a terminal, and the app keeps itself up to date from then on (the .deb and .rpm ask for your password to install an update).</p>
       <div class="installs">
         <div>
-          <h4>Ubuntu 22.04+, Debian 12+</h4>
-<pre><code>curl -LO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/Colima-Desk-<span data-v>0.3.2</span>-Ubuntu-Debian-x86_64.deb
+          <h4>Ubuntu 22.04+, Debian 12+, Mint, Pop!_OS</h4>
+<pre><code>cd /tmp
+curl -fLO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/Colima-Desk-<span data-v>0.3.2</span>-Ubuntu-Debian-x86_64.deb
 sudo apt install ./Colima-Desk-<span data-v>0.3.2</span>-Ubuntu-Debian-x86_64.deb</code></pre>
+          <p class="os-note">Installed from <code>~/Downloads</code> instead? apt may end with <i>N: Download is performed unsandboxed as root</i>: only a note, the install worked. Remove: <code>sudo apt remove colima-desk</code>.</p>
         </div>
         <div>
-          <h4>Fedora 38+ and other rpm systems</h4>
-<pre><code>curl -LO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/Colima-Desk-<span data-v>0.3.2</span>-Fedora-x86_64.rpm
+          <h4>Fedora 42+</h4>
+<pre><code>cd /tmp
+curl -fLO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/Colima-Desk-<span data-v>0.3.2</span>-Fedora-x86_64.rpm
 sudo dnf install ./Colima-Desk-<span data-v>0.3.2</span>-Fedora-x86_64.rpm</code></pre>
+          <p class="os-note">Remove: <code>sudo dnf remove colima-desk</code>.</p>
         </div>
         <div>
           <h4>Any other distribution (AppImage)</h4>
-<pre><code>curl -LO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/Colima-Desk-<span data-v>0.3.2</span>-Linux-x86_64.AppImage
+<pre><code>mkdir -p ~/Applications &amp;&amp; cd ~/Applications
+curl -fLO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/Colima-Desk-<span data-v>0.3.2</span>-Linux-x86_64.AppImage
 chmod +x Colima-Desk-<span data-v>0.3.2</span>-Linux-x86_64.AppImage
-./Colima-Desk-<span data-v>0.3.2</span>-Linux-x86_64.AppImage</code></pre>
+./Colima-Desk-<span data-v>0.3.2</span>-Linux-x86_64.AppImage &amp;</code></pre>
+          <p class="os-note">Keep the file where it is: updates replace it in place. <i>Cannot mount AppImage</i>? Install <code>fuse3</code>, or start it with <code>--appimage-extract-and-run</code>.</p>
         </div>
       </div>
-      <p class="os-sub">Then open <b>Colima Desk</b> from your applications menu, or run <code>colima-desk</code>. To check a download: <code>sha256sum -c SHA256SUMS --ignore-missing</code>.</p>
+      <p class="os-sub">Then open <b>Colima Desk</b> from your applications menu, or run <code>colima-desk</code>. To check a download, in the folder that holds it (each file must say <code>OK</code>):</p>
+      <div class="installs"><div>
+<pre><code>curl -fLO https://github.com/manlybeachlabs/colima-desk/releases/download/v<span data-v>0.3.2</span>/SHA256SUMS
+sha256sum -c SHA256SUMS --ignore-missing</code></pre>
+      </div></div>
     </section>
   </div>
 
